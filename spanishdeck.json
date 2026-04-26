@@ -1,0 +1,9 @@
+{
+  "id": "SpanishDeckY",
+  "name": "Spanish Deck",
+  "author": ["Yiavi"],
+  "description": "A balatro mod that adds the suits of the spanish deck",
+  "prefix": "spanishdeck",
+  "main_file": "spanishdeck.lua",
+  "version": "0.1"
+}
